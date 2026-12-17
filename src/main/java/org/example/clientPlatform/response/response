@@ -1,0 +1,62 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "orxjMcP6mc1DhC5M2l1Mu36c8YI",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "bMdC9_ANPEP09pA3V3r3m7jjteg",
+      "id": "UNpvc-vphOI",
+      "snippet": {
+        "publishedAt": "2026-11-06T17:26:43Z",
+        "channelId": "UCEbXEP7dXvFytRvVbXuApOQ",
+        "title": "И в чем я не права ? Диффузор шампанское - #WW1121274( арт вб, копируй вместе с WW)#жизнь #имена",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UNpvc-vphOI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UNpvc-vphOI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UNpvc-vphOI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UNpvc-vphOI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UNpvc-vphOI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ГИД АРОМАТОВ | НЕОБХОДИМЫЕ НАХОДКИ ДЛЯ ДОМА И УЮТА",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "ru",
+        "localized": {
+          "title": "И в чем я не права ? Диффузор шампанское - #WW1121274( арт вб, копируй вместе с WW)#жизнь #имена",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "1310",
+        "likeCount": "12",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}
